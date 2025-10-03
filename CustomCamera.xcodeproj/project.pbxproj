@@ -148,9 +148,11 @@
 				DEVELOPMENT_TEAM = 22MHF556GA;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = CustomCamera/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Precisamos de acesso à câmera para capturar fotos e salvar para cada item.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Precisamos utilizar o feed da câmera.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Precisamos de acesso às suas fotos para salvar fotos de cada item.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -176,9 +178,11 @@
 				DEVELOPMENT_TEAM = 22MHF556GA;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = CustomCamera/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Precisamos de acesso à câmera para capturar fotos e salvar para cada item.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Precisamos utilizar o feed da câmera.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Precisamos de acesso às suas fotos para salvar fotos de cada item.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
